@@ -15,8 +15,7 @@ reanalysis of the atmosphere. This project uses the
 
 - **July 2019 anomaly:** warmer than the 1991–2020 normal over western and central
   Europe (up to about +2 °C around France), colder in the north-east (down to about −3 °C).
-- **Long-term trend:** annual means in the Darmstadt grid cell rose by about +0.33 °C per
-  decade over 1959–2021.
+- **Long-term trend:** annual means in the Darmstadt grid cell rose by about +0.33 °C per decade over 1959–2021 (95% bootstrap interval: 0.24 to 0.41 °C per decade).
 - **Seasonal cycle:** in 2020, Darmstadt's seasonal amplitude (17.6 °C) was about twice
   Reading's (8.3 °C), consistent with Reading's maritime climate.
 - **2020 against the normal:** in the Darmstadt grid cell, 10 of 12 months were warmer
@@ -44,7 +43,7 @@ in `data/`. Later runs read the local copy.
 - The 64 × 32 grid averages over regions several hundred kilometres wide, so results
   describe regions, not specific locations.
 - Monthly means dilute short extremes such as heatwaves.
-- The trend is a descriptive least-squares fit, without a significance test.
+- The trend interval assumes a linear change and independent years; the residual lag-1 autocorrelation (0.19) does not contradict independence, but a weak positive autocorrelation would make the interval somewhat too narrow.
 - The WeatherBench 2 store ends in 2021, despite "2022" in its name.
 
 ## Technical notes
